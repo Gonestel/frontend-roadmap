@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book catalog</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="./">
+            <img src="./assets/book.svg" alt="Logo">
+            The Library
+            <p>Discover your next favorite book</p>
+        </a>
+    </header>
+
+    <main>
+        <section>
+            <h1>Discover Your Next Great Read</h1>
+            <p>Search millions of books, build your personal library, 
+                and never lose track of what to read next.</p>
+                
+            <form>
+                <input  id="search"
+                        type="text" 
+                        placeholder="Search for books by title or author" 
+                        minlength="1"
+                        maxlength="100"
+                        required>
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section id="result"></section>
+
+        <section>
+            <article>
+                <h3>The fellowship of the ring</h3>
+                <img
+                    src="./assets/the-fellowship-of-the-ring.jpg"
+                    alt="Cover of the book 'The fellowship of the ring'">
+                <p>J. R. R. Tolkien</p>
+                <p>1954</p>            
+            </article>
+            <article>
+                <h3>Fight club</h3>
+                <img
+                    src="./assets/fight-club.jpg"
+                    alt="Cover of the book 'Fight club'">
+                <p>Chuck Palahniuk</p>
+                <p>1996</p>
+            </article>
+            <article>
+                <h3>Gone with the wind</h3>
+                <img
+                    src="./assets/gone-with-the-wind.jpg"
+                    alt="Cover of the book 'Gone with the wind'">
+                <p>Margaret Mitchell</p>
+                <p>1936</p>
+            </article>
+        </section>
+        <aside>
+            <section>
+                <img src="./assets/heart.svg" alt="">
+                <h2>Favorites</h2>
+                <p>2 books saved</p>
+            </section>
+            <section>
+            <article>
+                <h3>The fellowship of the ring</h3>
+                <img
+                    src="./assets/the-fellowship-of-the-ring.jpg"
+                    alt="Cover of the book 'The fellowship of the ring'">
+                <p>J. R. R. Tolkien</p>
+                <p>1954</p>            
+            </article>
+            <article>
+                <h3>Fight club</h3>
+                <img
+                    src="./assets/fight-club.jpg"
+                    alt="Cover of the book 'Fight club'">
+                <p>Chuck Palahniuk</p>
+                <p>1996</p>
+            </article>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Powered by 
+            <a href="https://openlibrary.org/">Open Library</a>
+        </p>
+    </footer>
+</body>
+</html>
