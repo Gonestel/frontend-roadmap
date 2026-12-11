@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Book catalog</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="./index.html">
+            <img src="./assets/book.svg" alt="Logo">
+            <div class="logo-title">
+                The Library
+                <p>Discover your next favorite book</p>
+            </div>
+        </a>
+    </header>
+
+    <main>
+        <section class="headline-aria">
+            <h1>Discover Your Next Great Read</h1>
+            <p>Search millions of books, build your personal library, 
+                and never lose track of what to read next.</p>
+                
+            <form>
+                <input  id="search-bar"
+                        type="text" 
+                        placeholder="Search for books by title or author..." 
+                        minlength="1"
+                        maxlength="100"
+                        required>
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <div class="books">
+            <section class="results">
+                <article class="book-card">
+                    <img
+                        src="./assets/the-fellowship-of-the-ring.jpg"
+                        alt="Cover of the book 'The Fellowship of the Ring'">
+                    <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Fellowship of the Ring</h3>
+                        <p>J. R. R. Tolkien</p>
+                        <p>1954</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/fight-club.jpg"
+                        alt="Cover of the book 'Fight Club'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>Fight Club</h3>
+                        <p>Chuck Palahniuk</p>
+                        <p>1996</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/gone-with-the-wind.jpg"
+                        alt="Cover of the book 'Gone with the wind'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>Gone with the wind</h3>
+                        <p>Margaret Mitchell</p>
+                        <p>1936</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/The-Whisperer-in-Darkness.jpg"
+                        alt="Cover of the book 'The Whisperer in Darkness'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Whisperer in Darkness</h3>
+                        <p>H. P. Lovecraft</p>
+                        <p>1931</p>
+                    </div>
+                    <button></button>            
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/The-Snowman.jpg"
+                        alt="Cover of the book 'The Snowman'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Snowman</h3>
+                        <p>Jo Nesbø</p>
+                        <p>2007</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/the-tragedy-of-macbeth.jpg"
+                        alt="Cover of the book 'The Tragedy of Macbeth'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Tragedy of Macbeth</h3>
+                        <p>William Shakespeare</p>
+                        <p>1606</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/the-master-and-margarita.jpg"
+                        alt="Cover of the book 'The Master and Margarita'">
+                    <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Master and Margarita</h3>
+                        <p>Mikhail Bulgakov</p>
+                        <p>1967</p>
+                    </div>
+                    <button></button>         
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/The-Last-Wish.jpg"
+                        alt="Cover of the book 'The Last Wish'">
+                    <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>The Last Wish</h3>
+                        <p>Andrzej Sapkowski</p>
+                        <p>1993</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/Faust.jpg"
+                        alt="Cover of the book 'Faust'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>Faust</h3>
+                        <p>J. W. Goethe</p>
+                        <p>1832</p>
+                    </div>
+                    <button></button>
+                </article>
+                <article class="book-card">
+                    <img
+                        src="./assets/a-study-in-scarlet.jpg"
+                        alt="Cover of the book 'A Study in Scarlet'">
+                    <svg class="favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="book-description">
+                        <h3>A Study in Scarlet</h3>
+                        <p>A. C. Doyle</p>
+                        <p>1887</p>
+                    </div>
+                    <button></button>
+                </article>
+            </section>
+            <aside class="favorites-block">
+                <section class="favorites-head">
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="favorites-title">
+                        <h2>Favorites</h2>
+                        <p>3 books saved</p>
+                    </div>
+                </section>
+                <section class="favorites-body">
+                    <article class="book-card">
+                        <img
+                            src="./assets/the-fellowship-of-the-ring.jpg"
+                            alt="Cover of the book 'The fellowship of the ring'">
+                        <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                    3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                    3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                    3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                    3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                    stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div class="book-description">
+                            <h3>The Fellowship of the Ring</h3>
+                            <p>J. R. R. Tolkien</p>
+                            <p>1954</p>   
+                        </div>
+                        <button></button>         
+                    </article>
+                    <article class="book-card">
+                        <img
+                            src="./assets/the-master-and-margarita.jpg"
+                            alt="Cover of the book 'The Master and Margarita'">
+                        <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                    3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                    3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                    3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                    3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                    stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div class="book-description">
+                            <h3>The Master and Margarita</h3>
+                            <p>Mikhail Bulgakov</p>
+                            <p>1967</p> 
+                        </div>
+                        <button></button>           
+                    </article>
+                    <article class="book-card">
+                        <img
+                            src="./assets/The-Last-Wish.jpg"
+                            alt="Cover of the book 'The Last Wish'">
+                        <svg class="favorite is-favorite" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 
+                                    3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 
+                                    3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 
+                                    3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 
+                                    3.33337 9.33333L8.00004 14L12.6667 9.33333Z" stroke="#7C736A" stroke-width="1.33333" 
+                                    stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div class="book-description">
+                            <h3>The Last Wish</h3>
+                            <p>Andrzej Sapkowski</p>
+                            <p>1993</p>
+                        </div>
+                        <button></button>
+                    </article>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>Powered by 
+            <a href="https://openlibrary.org/">Open Library</a>
+        </p>
+    </footer>
+</body>
+</html>
