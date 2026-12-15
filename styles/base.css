@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background);
+    font-family: 'Playfair Display';
+    color: var(--black);
+}
+
+main {
+    margin: 2.5% 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    color: var(--text);
+    font-family: 'Source Sans 3';
+}
+
+h1 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+h2 {
+    margin-top: 0.5vw;
+    margin-bottom: 1px;
+
+    font-size: 11px;
+}
+
+button {
+    cursor: pointer;
+}
+
+svg {
+    box-sizing: content-box;
+    min-width: 7px;
+}
+
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 2.4vw;
+    }
+
+    h2 {
+        margin-bottom: 0;
+
+        font-size: 1.1vw;
+    }
+}
